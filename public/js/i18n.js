@@ -589,6 +589,206 @@ Jarimadan saqlaning|Избегайте штрафов|Avoid fines
 To‘lovni kuzating|Следите за оплатой|Track payments
 Usta chaqiring|Вызовите мастера|Call a tradesperson
 Keyingi qadam|Следующий шаг|Next step
+Tavsiya etilganlar|Рекомендуемые|Recommended
+Ustalar|Мастера|Tradespeople
+Kabinetim|Мой кабинет|My account
+Kommunal to‘lovlar|Коммунальные платежи|Utility bills
+Kelgan so‘rovlar|Входящие запросы|Incoming requests
+Bosh sahifa|Главная|Home
+AI yordam|AI-помощь|AI help
+E’lon|Объявление|Listing
+Hisobdan chiqish|Выйти из аккаунта|Sign out
+Mulkdor|Владелец|Owner
+Ijarachi|Арендатор|Tenant
+E’lon joylang|Разместите объявление|Post a listing
+So‘rovga javob bering|Ответьте на запрос|Answer a request
+Savol bering|Задайте вопрос|Ask a question
+Hisobga kirish|Вход в аккаунт|Sign in
+Siz kimsiz?|Кто вы?|Who are you?
+Joy qidiryapman|Ищу помещение|I need a space
+Biznesim uchun joyni ijaraga olaman|Арендую помещение для бизнеса|I rent a space for my business
+Joyim bor|У меня есть помещение|I have a space
+Binomni ijaraga beraman|Сдаю своё помещение|I rent out my property
+Keyin almashtirib bo‘lmaydi, shuning uchun to‘g‘risini tanlang.|Потом изменить нельзя, выберите верный вариант.|This can’t be changed later, so choose carefully.
+Fuqaroligingiz|Ваше гражданство|Residency
+Ro‘yxatdan o‘tgan telefon raqamingizni yozing.|Введите номер, с которым вы регистрировались.|Enter the phone number you registered with.
+Davom etish|Продолжить|Continue
+Hisobingiz bormi?|Уже есть аккаунт?|Have an account?
+Hisobingiz yo‘qmi?|Нет аккаунта?|No account yet?
+Mehmon bo‘lib ko‘rish|Смотреть как гость|Browse as a guest
+Pasport raqamingiz|Номер вашего паспорта|Your passport number
+JSHSHIR raqamingiz|Ваш ПИНФЛ|Your PINFL
+JSHSHIR|ПИНФЛ|PINFL
+Ma’lumotlar|Данные|Details
+Telefon|Телефон|Phone
+Shaxsni tasdiqlash|Личность|Identity
+Oxirgi qadam. Pasport raqamingizni kiriting.|Последний шаг. Введите номер паспорта.|Last step. Enter your passport number.
+Oxirgi qadam. JSHSHIR pasport yoki ID-kartangizda yozilgan 14 xonali raqam.|Последний шаг. ПИНФЛ — 14-значный номер в паспорте или ID-карте.|Last step. The PINFL is the 14-digit number in your passport or ID card.
+Pasport raqami|Номер паспорта|Passport number
+Tasdiqlash va boshlash|Подтвердить и начать|Confirm and start
+Sinov raqamini qo‘yish|Вставить тестовый номер|Use a test number
+Bu xakaton namunasi: raqam davlat bazasida tekshirilmaydi, serverga yuborilmaydi va faqat shu brauzerda saqlanadi. Sinab ko‘rayotgan bo‘lsangiz, haqiqiy raqamingizni yozmang.|Это прототип для хакатона: номер не проверяется по госбазе, не отправляется на сервер и хранится только в этом браузере. Если вы просто пробуете, не вводите настоящий номер.|This is a hackathon prototype: the number isn’t checked against any state database, isn’t sent to a server and stays in this browser. If you’re just trying it out, don’t enter your real number.
+Hozir kiritmaysizmi?|Не хотите вводить сейчас?|Not entering it now?
+Siz mehmon sifatida ko‘ryapsiz|Вы смотрите как гость|You’re browsing as a guest
+Joylar, narxlar, xarita, 3D ko‘rik va AI ochiq. Egasi bilan bog‘lanish uchun ro‘yxatdan o‘ting.|Помещения, цены, карта, 3D-обзор и AI открыты. Чтобы связаться с владельцем, зарегистрируйтесь.|Spaces, prices, map, 3D view and AI are open. Register to contact an owner.
+Bu mulkdorlar uchun|Это для владельцев|This is for owners
+Bu ijarachilar uchun|Это для арендаторов|This is for tenants
+Siz joy qidiruvchi sifatida ro‘yxatdan o‘tgansiz. E’lon joylash uchun boshqa raqam bilan mulkdor hisobini oching.|Вы зарегистрированы как арендатор. Чтобы разместить объявление, откройте аккаунт владельца на другой номер.|You’re registered as a tenant. To post a listing, open an owner account with a different number.
+Siz mulkdor sifatida ro‘yxatdan o‘tgansiz. Joyni ijaraga olish uchun boshqa raqam bilan ijarachi hisobini oching.|Вы зарегистрированы как владелец. Чтобы арендовать помещение, откройте аккаунт арендатора на другой номер.|You’re registered as an owner. To rent a space, open a tenant account with a different number.
+Tushunarli|Понятно|Got it
+Yangi e’lon joylash|Разместить объявление|Post a new listing
+Joy qidirish|Найти помещение|Find a space
+Surat, narx va manzilni kiriting|Добавьте фото, цену и адрес|Add a photo, price and address
+Narx, tuman va maydon bo‘yicha tanlang|Выберите по цене, району и площади|Choose by price, district and area
+E’lonlaringiz va kelgan so‘rovlar shu yerda.|Здесь ваши объявления и входящие запросы.|Your listings and incoming requests are here.
+So‘rovlaringiz, ijaralaringiz va to‘lovlar shu yerda.|Здесь ваши запросы, аренда и платежи.|Your requests, leases and bills are here.
+Kabinetimga o‘tish|Перейти в кабинет|Go to my account
+Quyosh va atrof-muhit|Солнце и окружение|Sunlight and surroundings
+Nomi yoki ko‘chasi bo‘yicha qidirish|Поиск по названию или улице|Search by name or street
+Qo‘shimcha shartlar|Дополнительные условия|More filters
+Filtrlarni tozalash|Сбросить фильтры|Clear filters
+Bu brauzer joylashuvni aniqlay olmaydi.|Этот браузер не умеет определять местоположение.|This browser can’t determine your location.
+Joylashuvingiz aniqlanmoqda…|Определяем ваше местоположение…|Finding your location…
+Siz eng yaqin joydan {n} km uzoqdasiz. Joylar yaqinligi bo‘yicha saralandi.|До ближайшего помещения {n} км. Список отсортирован по расстоянию.|The nearest space is {n} km away. Sorted by distance.
+Joylashuv taxminiy: ±{n} km. Aniqroq bo‘lishi uchun xaritada nuqtani bosing.|Местоположение примерное: ±{n} км. Для точности нажмите точку на карте.|Approximate location: ±{n} km. Tap the map to set it precisely.
+Joylar sizga yaqinligi bo‘yicha saralandi. Aniqlik: ±{n} m|Отсортировано по расстоянию до вас. Точность: ±{n} м|Sorted by distance from you. Accuracy: ±{n} m
+Brauzer joylashuvga ruxsat bermadi.|Браузер не дал доступ к местоположению.|The browser blocked location access.
+Joylashuvni aniqlash uzoq cho‘zildi.|Определение местоположения заняло слишком много времени.|Finding your location took too long.
+Qurilma joylashuvni aniqlay olmadi.|Устройство не смогло определить местоположение.|Your device couldn’t find its location.
+Joylashuv topilmadi|Местоположение не найдено|Location not found
+Manzil qatori yonidagi belgini bosing.|Нажмите значок рядом с адресной строкой.|Tap the icon next to the address bar.
+«Joylashuv» (Location) ga ruxsat bering.|Разрешите доступ к «Местоположению» (Location).|Allow access to Location.
+Sahifani yangilab, «Menga yaqin» ni qayta bosing.|Обновите страницу и снова нажмите «Рядом со мной».|Reload the page and tap “Near me” again.
+Telefon sozlamalarida joylashuv (GPS) yoqilganini tekshiring.|Проверьте, включена ли геолокация (GPS) в настройках телефона.|Check that location (GPS) is on in your phone settings.
+Sayt Telegram yoki Instagram ichida ochilgan bo‘lsa, Chrome yoki Safari’da oching.|Если сайт открыт внутри Telegram или Instagram, откройте его в Chrome или Safari.|If you opened the site inside Telegram or Instagram, open it in Chrome or Safari.
+Qayta urinib ko‘ring yoki joyingizni xaritada o‘zingiz belgilang.|Попробуйте ещё раз или отметьте место на карте сами.|Try again, or mark your spot on the map yourself.
+Xaritada o‘zim belgilayman|Отмечу на карте|I’ll mark it on the map
+Kafe uchun 5 mln gacha, gazi bor|Для кафе до 5 млн, с газом|For a café, up to 5M, with gas
+Atelye uchun oq devorli, 100 m² gacha|Для ателье, белые стены, до 100 м²|For an atelier, white walls, up to 100 m²
+IT jamoaga tayyor mebelli ofis|Офис с мебелью для IT-команды|Furnished office for an IT team
+Yuk mashinasi kiradigan katta ombor|Большой склад с въездом для грузовика|Large warehouse with truck access
+Qanday joy kerak? O‘z so‘zingiz bilan yozing|Какое помещение нужно? Напишите своими словами|What space do you need? Use your own words
+AI gapingizni tushunib, filtrlarni o‘zi qo‘yadi|AI поймёт вас и сам выставит фильтры|AI understands you and sets the filters
+Masalan: kafe uchun joy, oyiga 5 mln gacha, gazi bor|Например: помещение под кафе, до 5 млн в месяц, с газом|For example: a café space, up to 5M a month, with gas
+AI topsin|Найти с AI|Find with AI
+Narx|Цена|Price
+AI talabingizni o‘qiyapti…|AI читает ваш запрос…|AI is reading your request…
+AI hozir javob bermadi, so‘zlaringiz bo‘yicha qidirildi.|AI сейчас не ответил, поиск выполнен по вашим словам.|AI didn’t respond, so we searched by your words.
+Aynan shunday joy yo‘q. Eng yaqin variantlar uchun olib tashlandi: {x}.|Точно такого нет. Чтобы показать близкие варианты, убрано: {x}.|No exact match. Removed to show close options: {x}.
+Talabni tushunmadim. Biznes turi, narx yoki maydonni yozib ko‘ring.|Не удалось понять запрос. Укажите вид бизнеса, цену или площадь.|I couldn’t understand that. Try a business type, price or area.
+Olib tashlash|Убрать|Remove
+{n} m² dan katta|от {n} м²|over {n} m²
+{n} m² gacha|до {n} м²|up to {n} m²
+Hammasini tozalash|Сбросить всё|Clear all
+Yuqori|Высокая|High
+O‘rtacha|Средняя|Medium
+Past|Низкая|Low
+Ko‘chadagi tirbandlik|Загруженность улицы|Street traffic
+Quyosh qancha tushadi|Сколько солнца|How much sun it gets
+Zilzilaga chidamliligi|Сейсмостойкость|Earthquake resistance
+E’lonni boshqarish|Управлять объявлением|Manage listing
+Bu sizning e’loningiz. Holatini kabinetdan o‘zgartirasiz.|Это ваше объявление. Статус меняется в кабинете.|This is your listing. Change its status from your account.
+Siz mulkdor sifatida kirgansiz. Joyni faqat ijarachilar so‘raydi.|Вы вошли как владелец. Запросы отправляют только арендаторы.|You’re signed in as an owner. Only tenants can request a space.
+Bo‘shasa xabar bering|Сообщить, когда освободится|Tell me when it’s vacant
+Hozir band. Bo‘shaganda bildirishnoma keladi|Сейчас занято. Придёт уведомление, когда освободится|Taken now. You’ll be notified when it’s free
+Ta’mir tugaguncha ijara yopiq|Аренда закрыта до конца ремонта|Closed until repairs finish
+Egasiga murojaat qilasiz, hali pul to‘lamaysiz|Вы обращаетесь к владельцу, платить пока не нужно|You contact the owner, no payment yet
+Narxni kelishish|Договориться о цене|Negotiate the price
+O‘z narxingiz yoki shartingizni ayting|Предложите свою цену или условие|Offer your own price or terms
+Sherik bilan yarmini olish|Снять пополам с партнёром|Split it with a partner
+Joy va to‘lov ikki tadbirkorga teng bo‘linadi|Площадь и оплата делятся поровну|Space and rent are split equally
+AI’dan so‘rash|Спросить AI|Ask AI
+Bu joy biznesingizga mosmi, shuni aytadi|Подскажет, подходит ли это вашему бизнесу|Tells you if it suits your business
+Javob kutilmoqda|Ждём ответа|Waiting for a reply
+Ijarachi javobingizni kutyapti. Quyidagi uchta tugmadan birini bosing.|Арендатор ждёт ответа. Нажмите одну из трёх кнопок ниже.|The tenant is waiting. Press one of the three buttons below.
+Hozir hech narsa qilish shart emas. Egasi javob bersa, bildirishnoma keladi.|Сейчас ничего делать не нужно. Когда владелец ответит, придёт уведомление.|Nothing to do now. You’ll be notified when the owner replies.
+Siz yangi shart taklif qildingiz. Ijarachi javobini kuting.|Вы предложили новые условия. Ждите ответа арендатора.|You proposed new terms. Wait for the tenant’s reply.
+Egasi yangi shart taklif qildi. Quyidagi uchta tugmadan birini bosing.|Владелец предложил новые условия. Нажмите одну из трёх кнопок ниже.|The owner proposed new terms. Press one of the three buttons below.
+Ikkala tomon rozi. Endi shartnomani tuzib saqlang.|Обе стороны согласны. Теперь составьте и сохраните договор.|Both sides agree. Now prepare and save the contract.
+Bu so‘rov yopildi.|Этот запрос закрыт.|This request is closed.
+Hammasi tayyor. Shartnoma va muddat kabinetingizda turadi.|Всё готово. Договор и срок аренды — в вашем кабинете.|All done. The contract and dates are in your account.
+Javob keldi|Получен ответ|Reply received
+Roziman|Согласен|I agree
+Boshqa narx aytaman|Предложу другую цену|Offer another price
+Rad etaman|Отклоняю|Decline
+Bu namuna e’lon, haqiqiy egasi yo‘q. Sinash uchun hisobdan chiqib, boshqa raqam bilan mulkdor hisobini oching va javob bering.|Это образец, настоящего владельца нет. Для проверки выйдите, откройте аккаунт владельца на другой номер и ответьте.|This is a sample listing with no real owner. To test, sign out, open an owner account with another number and reply.
+Bu bo‘lim mulkdorlar uchun|Этот раздел для владельцев|This section is for owners
+Bu bo‘lim ijarachilar uchun|Этот раздел для арендаторов|This section is for tenants
+Joyingizni ijaraga bering|Сдайте своё помещение|Rent out your space
+Bu bo‘lim ro‘yxatdan o‘tganlar uchun|Этот раздел для зарегистрированных|This section needs an account
+Siz boshqa turdagi hisob bilan kirgansiz. O‘zingizga kerakli hamma narsa kabinetingizda turibdi.|Вы вошли с другим типом аккаунта. Всё нужное вам находится в вашем кабинете.|You’re signed in with a different account type. Everything you need is in your account.
+Ro‘yxatdan o‘ting, joyingiz suratini yuklang va ijarachilardan so‘rov qabul qiling. Birinchi e’lon bepul.|Зарегистрируйтесь, загрузите фото и получайте запросы. Первое объявление бесплатно.|Register, upload a photo and receive requests. The first listing is free.
+Ro‘yxatdan o‘tsangiz, egasiga so‘rov yuborasiz, shartnoma tuzasiz va to‘lovlarni kuzatasiz.|После регистрации вы сможете отправлять запросы, составлять договор и следить за платежами.|Once registered, you can send requests, prepare a contract and track bills.
+Hisobim bor, kirish|У меня есть аккаунт|I have an account
+Salom, {n}!|Здравствуйте, {n}!|Hello, {n}!
+Nima qilmoqchisiz?|Что вы хотите сделать?|What would you like to do?
+«{t}». Rozi bo‘ling yoki o‘z narxingizni ayting.|«{t}». Согласитесь или предложите свою цену.|“{t}”. Agree or offer your price.
+Javob berish|Ответить|Reply
+Kelishdingiz! Endi shartnoma tuzing|Вы договорились! Теперь составьте договор|You have a deal! Now prepare the contract
+«{t}». Shartnoma tayyor, faqat tekshirib saqlaysiz.|«{t}». Договор готов, проверьте и сохраните.|“{t}”. The contract is ready, just check and save it.
+Shartnomani ochish|Открыть договор|Open the contract
+So‘rovingiz yuborildi|Ваш запрос отправлен|Your request was sent
+«{t}». Egasi javob berishi bilan shu yerda ko‘rinadi.|«{t}». Ответ владельца появится здесь.|“{t}”. The owner’s reply will appear here.
+So‘rovni ko‘rish|Посмотреть запрос|View request
+Ijarangiz faol|Ваша аренда активна|Your lease is active
+To‘lovlarni kuzating, muammo bo‘lsa usta chaqiring.|Следите за платежами, при проблеме вызовите мастера.|Track your bills and call a tradesperson if something breaks.
+To‘lovlarni ko‘rish|Посмотреть платежи|View bills
+Biznesingizga joy topamiz|Найдём место для вашего бизнеса|Let’s find your business a space
+Qanday joy kerakligini oddiy so‘z bilan yozing, AI mosini topadi.|Опишите нужное помещение простыми словами, AI подберёт.|Describe what you need in plain words and AI will match it.
+Joy qidirishni boshlash|Начать поиск|Start searching
+AI’dan maslahat|Совет AI|AI advice
+Biznesingizga qaysi joy mosligini aytadi|Подскажет, что подходит вашему бизнесу|Tells you which space suits your business
+So‘rovlarim|Мои запросы|My requests
+Egalarning javobi va narx kelishuvi|Ответы владельцев и торг|Owner replies and price talks
+Shartnoma va ijara muddati|Договор и срок аренды|Contract and lease dates
+Yoqqan joylarim|Избранное|My favourites
+Yurakcha bosib saqlagan joylaringiz|Помещения, отмеченные сердечком|Spaces you saved with the heart
+Elektr, gaz va internet necha kunga yetadi|На сколько дней хватит света, газа и интернета|How many days your power, gas and internet will last
+Sizga {n} ta so‘rov keldi|Новых запросов: {n}|New requests: {n}
+«{t}»: {p}, {m}. Rozi bo‘ling yoki boshqa narx ayting.|«{t}»: {p}, {m}. Согласитесь или предложите другую цену.|“{t}”: {p}, {m}. Agree or offer another price.
+E’loningiz joylangan|Ваше объявление размещено|Your listing is live
+Ijarachi so‘rov yuborsa, shu yerda ko‘rinadi.|Запросы арендаторов появятся здесь.|Tenant requests will appear here.
+E’lonlarimni ko‘rish|Мои объявления|View my listings
+Joyingizni e’longa qo‘ying|Разместите своё помещение|List your space
+Surat, narx, manzil va mulk hujjati kerak. Birinchi e’lon bepul.|Нужны фото, цена, адрес и документ на собственность. Первое объявление бесплатно.|You need a photo, price, address and ownership document. The first listing is free.
+Holatini o‘zgartiring yoki tepaga chiqaring|Меняйте статус или поднимайте наверх|Change status or move to the top
+Rozi bo‘ling, rad eting yoki narx ayting|Согласитесь, откажите или назовите цену|Agree, decline or name a price
+Ijarachilarim|Мои арендаторы|My tenants
+Kim qachongacha ijarada turibdi|Кто и до какого числа арендует|Who rents and until when
+Soliq va jarimalar|Налоги и штрафы|Taxes and fines
+Qancha soliq to‘lashni hisoblang|Рассчитайте свой налог|Work out your tax
+Ko‘proq e’lon (PRO)|Больше объявлений (PRO)|More listings (PRO)
+Ikkinchi e’londan boshlab kerak bo‘ladi|Нужно начиная со второго объявления|Needed from your second listing
+Yurakcha bosib saqlagan joylaringiz.|Помещения, отмеченные сердечком.|Spaces you saved with the heart.
+Egasiga yuborgan so‘rovlaringiz va ularning javobi.|Ваши запросы владельцам и ответы на них.|Your requests to owners and their replies.
+Joyni oching va «Ijara so‘rovi yuborish» tugmasini bosing.|Откройте помещение и нажмите кнопку запроса на аренду.|Open a space and press the rental request button.
+Hozirgi va tugagan ijaralaringiz.|Текущая и завершённая аренда.|Your current and past leases.
+Egasi rozi bo‘lib, shartnoma saqlangach ijara shu yerda paydo bo‘ladi.|Аренда появится здесь после согласия владельца и сохранения договора.|A lease appears here once the owner agrees and the contract is saved.
+Profilim|Мой профиль|My profile
+Mulkdor: joyini ijaraga beradi|Владелец: сдаёт помещение|Owner: rents out a space
+Ijarachi: biznesiga joy qidiradi|Арендатор: ищет помещение для бизнеса|Tenant: looking for a business space
+Bu raqam faqat shu brauzerda saqlanadi va shartnomaga qo‘yiladi. E’londa yoki reytingda ko‘rinmaydi.|Номер хранится только в этом браузере и подставляется в договор. В объявлениях и отзывах его нет.|This number stays in this browser and is used in your contract. It isn’t shown in listings or ratings.
+Bo‘sh: ijaraga olish mumkin|Свободно: можно арендовать|Vacant: open for rent
+Aksiya: chegirma bor|Акция: есть скидка|Offer: discounted
+Ta’mirda: vaqtincha yopiq|На ремонте: временно закрыто|Under repair: closed for now
+Band: ijarachi bor|Занято: есть арендатор|Taken: has a tenant
+Har bir joyning holatini shu yerdan o‘zgartirasiz.|Здесь меняется статус каждого помещения.|Change the status of each space here.
+{d} gacha tepada|наверху до {d}|on top until {d}
+Ijara tugaguncha holat o‘zgarmaydi.|Статус не меняется до конца аренды.|The status is locked until the lease ends.
+Tepaga chiqarish|Поднять наверх|Move to the top
+Ijarachilar sizning joyingizni so‘ragan. Rozi bo‘ling yoki o‘z shartingizni ayting.|Арендаторы интересуются вашим помещением. Согласитесь или предложите свои условия.|Tenants want your space. Agree or propose your own terms.
+Xakaton namunasi: katalogdagi namuna joylarga shu brauzerdan yuborilgan so‘rovlar ham shu yerda ko‘rinadi.|Прототип: здесь видны и запросы по образцам из каталога, отправленные из этого браузера.|Prototype: requests sent from this browser for sample listings also appear here.
+Kim, qaysi joyda va qachongacha turibdi.|Кто, где и до какого числа арендует.|Who rents which space and until when.
+Shartnomani saqlab, ijarani boshlash|Сохранить договор и начать аренду|Save the contract and start the lease
+Mehmon rejimi yoqildi|Гостевой режим включён|Guest mode is on
+Xaritada turgan joyingizni bosing|Нажмите на карте место, где вы находитесь|Tap your location on the map
+Hisobdan chiqdingiz|Вы вышли из аккаунта|You’ve signed out
+Bu raqam ro‘yxatdan o‘tgan. Pastdagi «Kirish» ni bosing.|Этот номер уже зарегистрирован. Нажмите «Войти» ниже.|This number is already registered. Use “Sign in” below.
+Telefonni tasdiqlang|Подтвердите телефон|Confirm your phone
+Pasport raqamini to‘liq kiriting.|Введите номер паспорта полностью.|Enter the full passport number.
+JSHSHIR 14 ta raqamdan iborat bo‘lishi kerak.|ПИНФЛ должен состоять из 14 цифр.|The PINFL must be 14 digits.
+JSHSHIR tug‘ilgan sanangizga mos kelmadi. Raqamni qayta tekshiring.|ПИНФЛ не совпадает с датой рождения. Проверьте номер.|The PINFL doesn’t match your date of birth. Check the number.
+Bu JSHSHIR boshqa hisobda ishlatilgan.|Этот ПИНФЛ уже использован в другом аккаунте.|This PINFL is already used by another account.
 `.trim().split('\n').map(l => { const [k, ...v] = l.split('|'); return [k, v]; }));
 (() => {
   const D = window.DICT, put = (k, r, e) => D[k] = [r, e];

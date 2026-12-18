@@ -28,6 +28,16 @@ Gemini band bo'lsa (503), server o'zi qayta so'raydi, keyin `GEMINI_SPARE` model
 
 `HOST=0.0.0.0` va kerak bo'lsa `PORT` ni bering, oldiga HTTPS qo'ying (geolokatsiya HTTPS siz ishlamaydi).
 
+## Hisob turlari
+
+- **Mehmon** – katalog, narx, xarita, 3D ko'rik va AI ochiq. Egasining raqami, so'rov va shartnoma yopiq.
+- **Ijarachi** va **mulkdor** – rol ro'yxatdan o'tishda tanlanadi va keyin almashmaydi. Ikkala tomonni bitta brauzerda ko'rsatish uchun ikki xil telefon raqami bilan ro'yxatdan o'ting.
+- Telefon tasdiqlangach JSHSHIR so'raladi, kiritilmaguncha hisob ochilmaydi. Raqam uzunligi va tug'ilgan sanaga mosligi tekshiriladi, davlat bazasiga ulanmagan. U faqat brauzerda saqlanadi. Namoyishda «Sinov raqamini qo'yish» tugmasidan foydalaning.
+
+## AI filtr
+
+Katalogda «Kafe uchun 5 mln gacha, gazi bor» kabi gap yoziladi, AI uni filtrlarga aylantiradi (`lib/ai.js`, `mode: 'filter'`). AI javob bermasa, qidiruv kalit so'zlar bo'yicha davom etadi.
+
 ## Namuna holatidagi qismlar
 
 - SMS, ONE ID, kadastr, to'lov, kommunal kompaniyalar va jonli kameralar haqiqiy xizmatlarga ulanmagan.

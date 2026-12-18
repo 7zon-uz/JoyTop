@@ -14,13 +14,13 @@ const TR = .55; // xonalar orasidagi ochilish uzunligi
 let at = 0; for (const s of SC) { s.at = at; at += s.len; } const TOTAL = at;
 let J = null;
 
-function mount(root, { listing, t, fmt, night, href }) {
+function mount(root, { listing, t, fmt, night, cta }) {
   unmount();
   root.innerHTML = `<section class="jr" style="height:${(TOTAL + 1) * 100}vh"><div class="jr-pin">
     <canvas class="jr-cv" aria-hidden="true"></canvas><div class="jr-sh"></div>
     <div class="jr-copy" data-i="0"><h1><span class="ln"><i>${t('Biznesingizga')}</i></span> <span class="ln"><i>${t('joy topildi.')}</i></span></h1>
       <p>${t('Navoiy viloyatidagi ijaraga beriladigan noturar joylar. Pastga aylantiring va ko‘chadan to‘g‘ri xonaning ichiga kiring.')}</p>
-      <div class="row"><a class="btn pri" href="#/rol/ijarachi">${t('Ijaraga olmoqchiman')}</a><a class="btn glass" href="#/rol/mulkdor">${t('Ijaraga bermoqchiman')}</a></div></div>
+      <div class="row">${cta.map(([h, l], i) => `<a class="btn ${i ? 'glass' : 'pri'}" href="#/${h}">${t(l)}</a>`).join('')}</div></div>
     <div class="jr-copy mid" data-i="0b"><h2>${t('Ko‘chama-ko‘cha yurish shart emas.')}</h2><p>${t('Eshikdan kirmasdan oldin xonani, narxni va shartlarni ko‘rib chiqing.')}</p></div>
     ${SC.slice(1).map((s, k) => { const l = listing(s.lid); return `<div class="jr-copy side" data-i="${k + 1}"><h2>${t(l.title)}</h2><p>${t(l.desc)}</p><dl><div><dt>${t('Narxi')}</dt><dd>${fmt(l.price)}</dd></div><div><dt>${t('Tuman')}</dt><dd>${t(l.district)}</dd></div></dl><a class="btn pri" href="#/joy/${l.id}">${t('Joyni ochish')}</a></div>`; }).join('')}
     <div class="jr-tags">${SC.map((s, i) => (s.tags || []).map((g, j) => `<div class="tag3" data-t="${i}-${j}"><b>${t(g[3])}</b><span>${t(g[2])}</span></div>`).join('')).join('')}</div>

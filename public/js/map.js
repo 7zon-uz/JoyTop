@@ -29,6 +29,7 @@ class JTMap {
     }
     for (const [k, i] of this.T) if (!want.has(k)) { i.remove(); this.T.delete(k); }
     this.pl.replaceChildren(...this.marks.map(m => { const b = document.createElement('a'), [x, y] = this.px(m.lat, m.lng); b.className = 'pin' + (m.cls ? ' ' + m.cls : ''); b.textContent = m.text; if (m.href) b.href = m.href; b.style.left = x - x0 + 'px'; b.style.top = y - y0 + 'px'; b.style.textDecoration = 'none'; return b; }));
+    if (this.me && this.acc) { const c = document.createElement('div'), [x, y] = this.px(...this.me), r = Math.min(4000, this.acc / (156543 * Math.cos(this.me[0] * Math.PI / 180) / 2 ** this.z)); c.className = 'acc'; c.style.cssText = `left:${x - x0 - r}px;top:${y - y0 - r}px;width:${r * 2}px;height:${r * 2}px`; this.pl.append(c); }
     if (this.me) { const d = document.createElement('div'), [x, y] = this.px(...this.me); d.className = 'me'; d.style.left = x - x0 + 'px'; d.style.top = y - y0 + 'px'; this.pl.append(d); }
   }
 }
