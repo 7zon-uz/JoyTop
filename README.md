@@ -1,0 +1,40 @@
+# JoyTop
+
+Noturar joylar ijarasi platformasi. Qo'shimcha kutubxona o'rnatish shart emas, faqat Node.js 20.3+ kerak.
+
+## Ishga tushirish
+
+```bash
+node server.js
+```
+
+Brauzerda `http://localhost:4829` ni oching. Sinov SMS kodi: `4829`.
+
+## Jonli AI
+
+1. `.env.example` nusxasini `.env` deb saqlang.
+2. `GEMINI_API_KEY` ga o'z Gemini kalitingizni yozing va serverni qayta ishga tushiring.
+
+Kalit faqat serverda turadi, brauzerga chiqmaydi. Kalit bo'lmasa AI javob o'ylab chiqarmaydi, ulanmaganini aytadi.
+Gemini band bo'lsa (503), server o'zi qayta so'raydi, keyin `GEMINI_SPARE` modeliga o'tadi.
+
+## Serverga joylash
+
+`HOST=0.0.0.0` va kerak bo'lsa `PORT` ni bering, oldiga HTTPS qo'ying (geolokatsiya HTTPS siz ishlamaydi).
+
+## Namuna holatidagi qismlar
+
+- SMS, ONE ID, kadastr, to'lov, kommunal kompaniyalar va jonli kameralar haqiqiy xizmatlarga ulanmagan.
+- E'lonlar, ustalar va baholar namuna.
+- Ma'lumotlar shu brauzerda (`localStorage`) saqlanadi: ikki alohida telefon bir-birining so'rovini ko'rmaydi. Haqiqiy ishga tushirish uchun umumiy baza va serverdagi ro'yxatdan o'tish kerak.
+- Xarita va shriftlar internet talab qiladi. Ko'p foydalanuvchi bo'lsa, OpenStreetMap o'rniga alohida xarita xizmatini ulang.
+- Shartnoma shablonlarini ishlatishdan oldin yuristga ko'rsating.
+
+## Tuzilishi
+
+- `server.js` – sayt va AI uchun server
+- `public/js/engine.js` – suratdan 3D makon yasovchi qism
+- `public/js/journey.js` – bosh sahifadagi scroll sayohati
+- `public/js/app.js` – barcha sahifalar va amallar
+- `public/js/rules.js` – mulkdor qoidalari, jarimalar va soliq hisobi. BHM yoki stavka o'zgarsa, fayl boshidagi `LAW` ni yangilang
+- `public/js/map.js`, `data.js`, `i18n.js`, `photos.js` – xarita, namuna e'lonlar, tarjima, suratlar
