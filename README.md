@@ -2,6 +2,8 @@
 
 Noturar joylar ijarasi platformasi. Qo'shimcha kutubxona o'rnatish shart emas, faqat Node.js 20.3+ kerak.
 
+**Jonli sayt:** https://joytop-uz.vercel.app
+
 ## Ishga tushirish
 
 ```bash
@@ -18,7 +20,11 @@ Brauzerda `http://localhost:4829` ni oching. Sinov SMS kodi: `4829`.
 Kalit faqat serverda turadi, brauzerga chiqmaydi. Kalit bo'lmasa AI javob o'ylab chiqarmaydi, ulanmaganini aytadi.
 Gemini band bo'lsa (503), server o'zi qayta so'raydi, keyin `GEMINI_SPARE` modeliga o'tadi.
 
-## Serverga joylash
+## Vercel'ga joylash
+
+`npx vercel deploy --prod`. Kalitni loyiha sozlamalarida `GEMINI_API_KEY` nomi bilan Production uchun maxfiy saqlang, keyin qayta joylang.
+
+## O'z serveringizga joylash
 
 `HOST=0.0.0.0` va kerak bo'lsa `PORT` ni bering, oldiga HTTPS qo'ying (geolokatsiya HTTPS siz ishlamaydi).
 
@@ -32,7 +38,8 @@ Gemini band bo'lsa (503), server o'zi qayta so'raydi, keyin `GEMINI_SPARE` model
 
 ## Tuzilishi
 
-- `server.js` – sayt va AI uchun server
+- `server.js` – saytni kompyuterda yoki o'z serveringizda ishga tushiradi
+- `lib/ai.js` – jonli AI (Gemini) qismi, `api/` – shu qismning Vercel funksiyalari, `vercel.json` – Vercel sozlamasi
 - `public/js/engine.js` – suratdan 3D makon yasovchi qism
 - `public/js/journey.js` – bosh sahifadagi scroll sayohati
 - `public/js/app.js` – barcha sahifalar va amallar
