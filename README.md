@@ -1,10 +1,22 @@
+<div align="center">
+
 # JoyTop
 
-Noturar joylar ijarasi platformasi. Qo'shimcha kutubxona o'rnatish shart emas, faqat Node.js 20.3+ kerak.
+**Navoiy viloyatida biznes uchun noturar joy ijarasi: 3D ko'rik, AI filtr, xarita va shartnoma bitta joyda.**
 
-**Jonli sayt:** https://joytop-uz.vercel.app
+<a href="https://joytop-uz.vercel.app"><img src="docs/ochish.svg" width="340" alt="Jonli saytni ochish"></a>
+
+### [joytop-uz.vercel.app](https://joytop-uz.vercel.app)
+
+<a href="https://joytop-uz.vercel.app"><img src="docs/joytop.jpg" width="100%" alt="JoyTop bosh sahifasi"></a>
+
+Ro'yxatdan o'tmasdan ham ko'rish mumkin. Ro'yxatdan o'tib sinash uchun SMS kodi: `4829`, JSHSHIR oynasida «Sinov raqamini qo'yish» tugmasini bosing.
+
+</div>
 
 ## Ishga tushirish
+
+Qo'shimcha kutubxona o'rnatish shart emas, faqat Node.js 20.3+ kerak.
 
 ```bash
 node server.js
